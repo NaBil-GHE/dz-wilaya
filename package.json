@@ -1,0 +1,12 @@
+{
+  "name": "dz-wilaya",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Nabil GHENISSA",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "nodemon"
+  }
+}
