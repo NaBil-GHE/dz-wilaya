@@ -27,5 +27,12 @@ function getWilayaByPostalCode(codePostal) {
   return wilayas.find(wilaya => wilaya.codePostal === codePostal);
 }
 
+function checkCodePostalWilayaMatch(code, codePostal) {
+    const wilaya = getWilayaByCode(code);
+    return wilaya && wilaya.codePostal === codePostal;
+}
+
+
+
 
 
