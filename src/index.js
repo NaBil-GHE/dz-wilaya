@@ -32,6 +32,30 @@ function checkCodePostalWilayaMatch(code, codePostal) {
     return wilaya && wilaya.codePostal === codePostal;
 }
 
+function validateWilayaCode(code) {
+    if (!code) return false;
+
+    const codeStr = String(code).padStart(2, '0');
+
+    if (!/^\d{2}$/.test(codeStr)) return false;
+
+    return wilayas.some(wilaya => wilaya.code === codeStr);
+}
+
+
+
+module.exports = {
+    getAllWilayas,
+    getWilayaByCode,
+    getWilayasByRegion,
+    getWilayaByName,
+    getWilayaByArName,
+    getWilayaByCapital,
+    getWilayaByPostalCode,
+    checkCodePostalWilayaMatch,
+    validateWilayaCode,
+};
+
 
 
 
