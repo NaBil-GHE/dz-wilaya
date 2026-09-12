@@ -1,4 +1,4 @@
-export const wilayas = [
+const wilayas = [
   {
     code: "01",
     name: "Adrar",
@@ -469,15 +469,15 @@ export const wilayas = [
     ar_name: "أفلو",
     region: "Centre-Sud",
     capital: "Aflou",
-    codePostal: 59000,
+    codePostal: "59000",
   },
   {
     code: "60",
-    name: "Berriane", 
+    name: "Barika",
     ar_name: "بريكة",
     region: "Est",
-    capital: "Berriane",
-    codePostal: 60000,
+    capital: "Barika",
+    codePostal: "60000",
   },
   {
     code: "61",
@@ -485,7 +485,7 @@ export const wilayas = [
     ar_name: "قصر الشلالة",
     region: "Centre",
     capital: "Ksar Chellala",
-    codePostal: 61000,
+    codePostal: "61000",
   },
   {
     code: "62",
@@ -493,7 +493,7 @@ export const wilayas = [
     ar_name: "مسعد",
     region: "Centre-Sud",
     capital: "Messaad",
-    codePostal: 62000,
+    codePostal: "62000",
   },
   {
     code: "63",
@@ -501,7 +501,7 @@ export const wilayas = [
     ar_name: "عين وسارة",
     region: "Centre",
     capital: "Ain Oussera",
-    codePostal: 63000,
+    codePostal: "63000",
   },
   {
     code: "64",
@@ -509,7 +509,7 @@ export const wilayas = [
     ar_name: "بوسعادة",
     region: "Centre",
     capital: "Bou Saada",
-    codePostal: 64000,
+    codePostal: "64000",
   },
   {
     code: "65",
@@ -517,7 +517,7 @@ export const wilayas = [
     ar_name: "الأبيض سيدي الشيخ",
     region: "Sud-Ouest",
     capital: "El Abiodh Sidi Cheikh",
-    codePostal: 65000,
+    codePostal: "65000",
   },
   {
     code: "66",
@@ -525,7 +525,7 @@ export const wilayas = [
     ar_name: "القنطرة",
     region: "Est",
     capital: "El Kantara",
-    codePostal: 66000,
+    codePostal: "66000",
   },
   {
     code: "67",
@@ -533,7 +533,7 @@ export const wilayas = [
     ar_name: "بئر العاتر",
     region: "Est",
     capital: "Bir El Ater",
-    codePostal: 67000,
+    codePostal: "67000",
   },
   {
     code: "68",
@@ -541,7 +541,7 @@ export const wilayas = [
     ar_name: "قصر البخاري",
     region: "Centre",
     capital: "Ksar El Boukhari",
-    codePostal: 68000,
+    codePostal: "68000",
   },
   {
     code: "69",
@@ -549,7 +549,8 @@ export const wilayas = [
     ar_name: "العريشة",
     region: "Ouest",
     capital: "El Aricha",
-    codePostal: 69000,
+    codePostal: "69000",
   },
-
 ];
+
+module.exports = { wilayas };
