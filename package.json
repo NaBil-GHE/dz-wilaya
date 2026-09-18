@@ -1,11 +1,25 @@
 {
   "name": "dz-wilaya",
-  "version": "1.0.0",
-  "description": "A comprehensive JavaScript library for managing Algerian Wilayas (provinces) data",
-  "license": "ISC",
+  "version": "1.1.0",
+  "description": "Lightweight JavaScript & TypeScript library for querying, searching, and validating Algerian Wilayas (provinces) data",
+  "license": "MIT",
   "author": "Nabil GHENISSA",
   "type": "commonjs",
   "main": "src/index.js",
+  "module": "src/index.mjs",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    }
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "algeria",
     "wilaya",
@@ -14,7 +28,8 @@
     "provinces",
     "dzair",
     "postal-code",
-    "region"
+    "region",
+    "typescript"
   ],
   "repository": {
     "type": "git",
@@ -24,7 +39,10 @@
     "url": "https://github.com/NaBil-GHE/dz-wilaya/issues"
   },
   "homepage": "https://github.com/NaBil-GHE/dz-wilaya#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
-    "test": "nodemon"
+    "test": "node --test"
   }
 }
